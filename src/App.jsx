@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./App.css";
 import ActivityItem from "./ActivityItem";
 
 function App() {
@@ -22,19 +23,21 @@ function App() {
   };
 
   return (
-    <div style={{ padding: "20px" }}>
+    <div className="container">
       <h1>Daftar Aktivitas Mahasiswa</h1>
 
-      <input
-        type="text"
-        placeholder="Masukkan aktivitas"
-        value={input}
-        onChange={(e) => setInput(e.target.value)}
-      />
+      <div className="input-area">
+        <input
+          type="text"
+          placeholder="Masukkan aktivitas"
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+        />
 
-      <button onClick={addActivity}>
-        Tambah
-      </button>
+        <button onClick={addActivity}>
+          Tambah
+        </button>
+      </div>
 
       {activities.length === 0 ? (
         <p>Belum ada aktivitas</p>

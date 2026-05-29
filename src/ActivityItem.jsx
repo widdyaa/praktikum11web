@@ -1,12 +1,9 @@
 function ActivityItem({ activity, onDelete }) {
   return (
-    <li style={{ marginBottom: "10px" }}>
-      {activity}
+    <li className="activity-item">
+      <span>{activity}</span>
 
-      <button
-        onClick={onDelete}
-        style={{ marginLeft: "10px" }}
-      >
+      <button onClick={onDelete}>
         Hapus
       </button>
     </li>
